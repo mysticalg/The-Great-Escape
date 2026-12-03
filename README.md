@@ -39,3 +39,5 @@ To enable it in your GitHub repository:
 4. Push to `main` (or run the workflow manually from the **Actions** tab).
 
 Once deployment finishes, GitHub will publish the game URL.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
