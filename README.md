@@ -41,3 +41,5 @@ To enable it in your GitHub repository:
 Once deployment finishes, GitHub will publish the game URL.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
